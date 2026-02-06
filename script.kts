@@ -1,10 +1,12 @@
-#! /usr/bin/env kotlin
+#! /usr/bin/env bash
 
-fun meow(msg : () -> String) {
-    println(msg())
+function meow() {
+    msg=$1
+    echo $msg
 }
 
-meow { "Quack!" }
-meow { "Meow?" }
-meow { "..." }
-meow { "Meow!" }
+meow "Quack!"
+meow "Meow?"
+meow "..."
+meow "Meow!"
+
