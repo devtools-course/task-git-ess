@@ -4,8 +4,7 @@ fun meow(msg : () -> String) {
     println(msg())
 }
 
-println("Quack!")
+meow { "Quack!" }
 meow { "Meow?" }
 meow { "..." }
 meow { "Meow!" }
-
