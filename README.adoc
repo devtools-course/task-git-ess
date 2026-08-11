@@ -1,4 +1,4 @@
-= Task Make
+= Task Git Essentials
 
 :icons: font
 
