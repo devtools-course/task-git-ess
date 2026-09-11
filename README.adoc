@@ -2,7 +2,8 @@
 
 :icons: font
 
-> Fenrir ID: `git/ess-nib`
+> Fenrir ID: `git/ess-nib` +
+> Points: `80`
 
 == Task submission
 
@@ -13,6 +14,8 @@ Add this repository as a remote and fetch all branches.
 
 Tests check each commit's hash: do not create any extra commits unless it is stated.
 Use detached mode to check out to the required branch and create a local branch from the commit you've switched to.
+
+Each part adds `8` points to the final score. 
 
 == Task description
 
