@@ -4,28 +4,29 @@
 
 > Fenrir ID: `git/ess-nib`
 
-WARNING: Update tests!
-
 == Task submission
 
-Do not create any merge request! Just push all the branches to the remote repository.
-
-== Task description
+Do not create any merge request! Just push all the branches to the solution repository.
 
 The task sources are available https://github.com/devtools-course/task-git-ess[here].
 Add this repository as a remote and fetch all branches.
+
+Tests check each commit's hash: do not create any extra commits unless it is stated.
+Use detached mode to check out to the required branch and create a local branch from the commit you've switched to.
+
+== Task description
 
 === Part 1
 
 Merge branch `2` into branch `1`. A merge conflict must occur. Resolve it as follows:
 
 * Delete a file that was removed in one of the branches
-* Preserve all changes in the other file: the data must be ordered
+* Preserve all changes in the other file: combine the changes so that the lines are ordered alphabetically
 * Merge-commit's message must be `3`
 
 === Part 2
 
-Assume branch `3` is `main` and you are developing a feature on branch `4`. You have already merged several changes from other collaborators and now the feature is finally ready. You have to rebase the branch `4` on top of the branch `3`. The resulting commit's message must be `4`.
+Assume branch `3` is `main` and you are developing a feature on branch `4`. You have already merged several changes from `4` by other collaborators and now the feature is finally ready. You have to rebase the branch `4` on top of the branch `3`. The resulting commit's message must be `4`.
 
 === Part 3
 
@@ -70,7 +71,7 @@ WARNING: You must not use `dos2unix` utility!
 
 === Part 10
 
-Assume, we have a project that has two modules: `moduleA` and `moduleB`. Both modules share the same dependency `deps`. To reduce code duplication you have to change the `deps` directory in `moduleB` to a link to the same directory in `moduleA`.
+You are to work with branch `16`. Assume, we have a project that has two modules: `moduleA` and `moduleB`. Both modules share the same dependency `deps`. To reduce code duplication you have to change the `deps` directory in `moduleB` to a link to the same directory in `moduleA`.
 
 == Questions
 
